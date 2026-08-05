@@ -1,0 +1,4 @@
+INIT_PROC test_herencia_hijo.txt 1
+SLEEP 6000
+MUTEX_LOCK RECURSO
+EXIT

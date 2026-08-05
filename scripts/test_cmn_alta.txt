@@ -1,0 +1,6 @@
+INIT_PROC test_cmn_baja.txt 1
+SLEEP 100
+SET EAX 1
+SET EBX 1
+SUM EAX EBX
+EXIT
